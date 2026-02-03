@@ -1,6 +1,0 @@
-# Setup requirements untuk dataset generation dengan free APIs
-google-generativeai>=0.3.0  # Gemini Pro (FREE & UNLIMITED)
-groq>=0.4.0                 # Groq Llama 3 (FREE & FAST)
-anthropic>=0.18.0           # Claude ($5 credit)
-openai>=1.10.0              # GPT-3.5 ($5 credit)
-fire>=0.5.0                 # CLI interface

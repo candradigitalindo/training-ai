@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QLoRA Training UI</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container">
+      <div class="brand">QLoRA Training UI</div>
+      <nav class="nav">
+        <a href="/">Dashboard</a>
+        <a href="/training">Training Info</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="app-footer">
+    <div class="container">Terakhir diperbarui {{ status.updated_at.strftime('%Y-%m-%d %H:%M UTC') }}</div>
+  </footer>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const adapterForm = document.getElementById("adapterForm");
+      const adapterSelect = document.getElementById("adapterSelect");
+      const adapterStatus = document.getElementById("adapterStatus");
+
+      if (adapterForm && adapterSelect) {
+        adapterForm.addEventListener("submit", async (event) => {
+          event.preventDefault();
+          const name = adapterSelect.value;
+          if (adapterStatus) adapterStatus.textContent = "Menyimpan...";
+          try {
+            const resp = await fetch("/api/training/adapter", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ name }),
+            });
+            const data = await resp.json();
+            if (adapterStatus) {
+              adapterStatus.textContent = data.ok ? "Berhasil" : (data.message || "Gagal");
+            }
+          } catch (err) {
+            if (adapterStatus) adapterStatus.textContent = "Gagal";
+          }
+        });
+      }
+
+      document.querySelectorAll(".bar[data-progress]").forEach((bar) => {
+        const value = bar.getAttribute("data-progress");
+        if (value) {
+          bar.style.width = `${value}%`;
+        }
+      });
+
+      const statusBadge = document.getElementById("statusBadge");
+      const progressBar = document.getElementById("progressBar");
+      const progressText = document.getElementById("progressText");
+      const lossValue = document.getElementById("lossValue");
+      const evalLossValue = document.getElementById("evalLossValue");
+      const throughputValue = document.getElementById("throughputValue");
+      const tokensValue = document.getElementById("tokensValue");
+      const etaValue = document.getElementById("etaValue");
+      const metricsBody = document.getElementById("metricsBody");
+
+      const source = new EventSource("/api/training/stream");
+      source.onmessage = (event) => {
+        try {
+          const payload = JSON.parse(event.data);
+          const status = payload.status;
+          if (!status) return;
+
+          const progress = Math.round(status.progress * 1000) / 10;
+          if (progressBar) {
+            progressBar.setAttribute("data-progress", progress.toString());
+            progressBar.style.width = `${progress}%`;
+          }
+          if (progressText) {
+            progressText.textContent = `Step ${status.current_step} / ${status.max_steps}`;
+          }
+          if (statusBadge) {
+            statusBadge.textContent = status.status.toUpperCase();
+            statusBadge.className = `status-badge status-${status.status}`;
+          }
+
+          const latest = status.metrics?.[status.metrics.length - 1];
+          if (latest) {
+            if (lossValue) lossValue.textContent = latest.loss.toFixed(3);
+            if (evalLossValue) evalLossValue.textContent = latest.eval_loss.toFixed(3);
+            if (throughputValue) throughputValue.textContent = `${latest.throughput.toFixed(1)} samples/s`;
+            if (tokensValue) tokensValue.textContent = latest.tokens_per_sec.toFixed(1);
+          }
+          if (etaValue) etaValue.textContent = `${status.eta_minutes} menit`;
+
+          if (metricsBody && Array.isArray(status.metrics)) {
+            metricsBody.innerHTML = "";
+            status.metrics.slice(-10).forEach((m) => {
+              const row = document.createElement("tr");
+              row.innerHTML = `
+                <td>${m.step}</td>
+                <td>${Number(m.loss).toFixed(3)}</td>
+                <td>${Number(m.lr).toExponential(2)}</td>
+                <td>${Number(m.throughput).toFixed(1)}</td>
+                <td>${Number(m.tokens_per_sec).toFixed(1)}</td>
+                <td>${Number(m.eval_loss).toFixed(3)}</td>
+                <td>${Number(m.eval_perplexity).toFixed(2)}</td>
+              `;
+              metricsBody.appendChild(row);
+            });
+          }
+        } catch (err) {
+          console.error(err);
+        }
+      };
+    });
+  </script>
+</body>
+</html>

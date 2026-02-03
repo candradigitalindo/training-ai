@@ -1,0 +1,49 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<section class="hero">
+  <div>
+    <h1>Ringkasan Pelatihan</h1>
+    <p>Monitor status QLoRA secara real-time dengan indikator yang jelas dan terukur.</p>
+  </div>
+  <div id="statusBadge" class="status-badge status-{{ status.status }}">{{ status.status | upper }}</div>
+</section>
+
+<section class="grid">
+  <div class="card">
+    <h3>Project</h3>
+    <p class="value">{{ config.project_name }}</p>
+    <p class="muted">Base model: {{ config.base_model }}</p>
+  </div>
+  <div class="card">
+    <h3>Dataset</h3>
+    <p class="value">{{ config.dataset }}</p>
+    <p class="muted">Batch size: {{ config.batch_size }} • Grad Acc: {{ config.gradient_accumulation_steps }}</p>
+  </div>
+  <div class="card">
+    <h3>Progress</h3>
+    <div class="progress">
+      <div id="progressBar" class="bar" data-progress="{{ (status.progress * 100) | round(1) }}"></div>
+    </div>
+    <p id="progressText" class="muted">Step {{ status.current_step }} / {{ status.max_steps }}</p>
+  </div>
+</section>
+
+<section class="grid">
+  <div class="card">
+    <h3>Loss</h3>
+    <p id="lossValue" class="value">{{ status.metrics[-1].loss }}</p>
+    <p class="muted">Eval loss: <span id="evalLossValue">{{ status.metrics[-1].eval_loss }}</span></p>
+  </div>
+  <div class="card">
+    <h3>Throughput</h3>
+    <p id="throughputValue" class="value">{{ status.metrics[-1].throughput }} samples/s</p>
+    <p class="muted">Tokens/s: <span id="tokensValue">{{ status.metrics[-1].tokens_per_sec }}</span></p>
+  </div>
+  <div class="card">
+    <h3>ETA</h3>
+    <p id="etaValue" class="value">{{ status.eta_minutes }} menit</p>
+    <p class="muted">Mulai: {{ status.started_at.strftime('%Y-%m-%d %H:%M UTC') }}</p>
+  </div>
+</section>
+{% endblock %}

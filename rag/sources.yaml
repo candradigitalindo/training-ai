@@ -1,0 +1,266 @@
+sources:
+  - name: laravel
+    base_urls:
+      - https://laravel.com/docs/11.x
+    max_depth: 3
+    max_pages: 600
+    request_delay_seconds: 1.2
+    include_patterns:
+      - "/docs/11.x"
+  - name: vue
+    base_urls:
+      - https://vuejs.org/guide/
+      - https://vuejs.org/api/
+    max_depth: 3
+    request_delay_seconds: 1.0
+    include_patterns:
+      - "/guide/"
+      - "/api/"
+  - name: react
+    base_urls:
+      - https://react.dev/learn
+      - https://react.dev/reference
+    max_depth: 3
+    request_delay_seconds: 1.0
+    include_patterns:
+      - "/learn"
+      - "/reference"
+  - name: flutter
+    base_urls:
+      - https://docs.flutter.dev/
+    max_depth: 4
+    max_pages: 1200
+    request_delay_seconds: 1.5
+  - name: golang
+    base_urls:
+      - https://go.dev/doc/
+      - https://go.dev/ref/
+    max_depth: 3
+    request_delay_seconds: 1.0
+  - name: mikrotik
+    base_urls:
+      - https://help.mikrotik.com/docs/
+    max_depth: 3
+    request_delay_seconds: 1.5
+  - name: express
+    base_urls:
+      - https://expressjs.com/en/4x/api.html
+    max_depth: 1
+    request_delay_seconds: 0.8
+  - name: typescript
+    base_urls:
+      - https://www.typescriptlang.org/docs/
+    max_depth: 3
+    request_delay_seconds: 1.0
+  - name: cisco
+    base_urls:
+      - https://www.cisco.com/c/en/us/td/docs/
+    max_depth: 2
+    request_delay_seconds: 2.0
+  - name: owasp
+    base_urls:
+      - https://owasp.org/www-project-top-ten/
+      - https://owasp.org/www-project-cheat-sheets/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: nginx
+    base_urls:
+      - https://nginx.org/en/docs/
+    max_depth: 2
+    request_delay_seconds: 1.0
+  - name: apache_httpd
+    base_urls:
+      - https://httpd.apache.org/docs/
+    max_depth: 2
+    request_delay_seconds: 1.0
+  - name: docker
+    base_urls:
+      - https://docs.docker.com/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: kubernetes
+    base_urls:
+      - https://kubernetes.io/docs/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: systemd
+    base_urls:
+      - https://www.freedesktop.org/software/systemd/man/
+    max_depth: 1
+    request_delay_seconds: 1.0
+  - name: rfc
+    base_urls:
+      - https://www.rfc-editor.org/rfc/
+    max_depth: 1
+    request_delay_seconds: 2.0
+  - name: postgres
+    base_urls:
+      - https://www.postgresql.org/docs/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: mysql
+    base_urls:
+      - https://dev.mysql.com/doc/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: mariadb
+    base_urls:
+      - https://mariadb.com/kb/en/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: sqlite
+    base_urls:
+      - https://sqlite.org/docs.html
+    max_depth: 1
+    request_delay_seconds: 1.0
+  - name: mongodb
+    base_urls:
+      - https://www.mongodb.com/docs/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: redis
+    base_urls:
+      - https://redis.io/docs/
+    max_depth: 2
+    request_delay_seconds: 1.0
+  - name: elastic
+    base_urls:
+      - https://www.elastic.co/guide/en/elasticsearch/reference/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: opensearch
+    base_urls:
+      - https://opensearch.org/docs/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: cassandra
+    base_urls:
+      - https://cassandra.apache.org/doc/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: cockroachdb
+    base_urls:
+      - https://www.cockroachlabs.com/docs/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: clickhouse
+    base_urls:
+      - https://clickhouse.com/docs/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: serverfault
+    base_urls:
+      - https://serverfault.com/questions
+    max_depth: 1
+    max_pages: 300
+    request_delay_seconds: 3.0
+  - name: superuser
+    base_urls:
+      - https://superuser.com/questions
+    max_depth: 1
+    max_pages: 300
+    request_delay_seconds: 3.0
+  - name: stackoverflow
+    base_urls:
+      - https://stackoverflow.com/questions
+    max_depth: 1
+    max_pages: 300
+    request_delay_seconds: 3.0
+  - name: microsoft_learn
+    base_urls:
+      - https://learn.microsoft.com/en-us/
+    max_depth: 2
+    request_delay_seconds: 2.0
+  - name: cisco_community
+    base_urls:
+      - https://community.cisco.com/
+    max_depth: 1
+    max_pages: 200
+    request_delay_seconds: 3.0
+  - name: mikrotik_forum
+    base_urls:
+      - https://forum.mikrotik.com/
+    max_depth: 1
+    max_pages: 200
+    request_delay_seconds: 3.0
+  - name: aws_docs
+    base_urls:
+      - https://docs.aws.amazon.com/
+    max_depth: 2
+    request_delay_seconds: 2.0
+  - name: gcp_docs
+    base_urls:
+      - https://cloud.google.com/docs
+    max_depth: 2
+    request_delay_seconds: 2.0
+  - name: oracle_docs
+    base_urls:
+      - https://docs.oracle.com/
+    max_depth: 2
+    request_delay_seconds: 2.0
+  - name: cloudflare
+    base_urls:
+      - https://developers.cloudflare.com/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: fastly
+    base_urls:
+      - https://developer.fastly.com/reference/
+    max_depth: 2
+    request_delay_seconds: 2.0
+  - name: akamai
+    base_urls:
+      - https://techdocs.akamai.com/
+    max_depth: 2
+    request_delay_seconds: 2.0
+  - name: cloudflare_isp
+    base_urls:
+      - https://www.cloudflare.com/learning/
+    max_depth: 2
+    request_delay_seconds: 2.0
+  - name: nginx_proxy
+    base_urls:
+      - https://nginx.org/en/docs/http/ngx_http_proxy_module.html
+    max_depth: 1
+    request_delay_seconds: 1.0
+  - name: haproxy
+    base_urls:
+      - https://www.haproxy.org/download/2.9/doc/
+    max_depth: 1
+    request_delay_seconds: 1.5
+  - name: squid
+    base_urls:
+      - http://www.squid-cache.org/Doc/
+    max_depth: 1
+    request_delay_seconds: 1.5
+  - name: openvpn
+    base_urls:
+      - https://openvpn.net/community-resources/
+    max_depth: 2
+    request_delay_seconds: 1.5
+  - name: wireguard
+    base_urls:
+      - https://www.wireguard.com/quickstart/
+      - https://www.wireguard.com/protocol/
+    max_depth: 1
+    request_delay_seconds: 1.0
+
+crawl:
+  max_pages: 800
+  max_depth: 2
+  user_agent: "RAGDocCrawler/1.0"
+  user_agents:
+    - "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36"
+    - "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:122.0) Gecko/20100101 Firefox/122.0"
+    - "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_6) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.15"
+  allow_external: false
+  max_bytes: 200000000000
+  request_delay_seconds: 1.0
+  jitter_seconds: [1.0, 5.0]
+  respect_robots: true
+  exclude_patterns:
+    - "?search="
+    - "?query="
+    - "?q="
+    - "/search"
+    - "#"

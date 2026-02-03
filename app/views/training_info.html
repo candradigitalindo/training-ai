@@ -1,0 +1,186 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<section class="hero">
+  <div>
+    <h1>Informasi Pelatihan QLoRA</h1>
+    <p>Detail konfigurasi dan metrik terbaru untuk pengambilan keputusan yang terukur.</p>
+  </div>
+  <div id="statusBadge" class="status-badge status-{{ status.status }}">{{ status.status | upper }}</div>
+</section>
+
+<section class="grid two">
+  <div class="card">
+    <h3>Konfigurasi</h3>
+    <ul class="list">
+      <li><span>Base model</span><strong>{{ config.base_model }}</strong></li>
+      <li><span>Dataset</span><strong>{{ config.dataset }}</strong></li>
+      <li><span>Learning rate</span><strong>{{ config.learning_rate }}</strong></li>
+      <li><span>LoRA r / alpha</span><strong>{{ config.lora_r }} / {{ config.lora_alpha }}</strong></li>
+      <li><span>Dropout</span><strong>{{ config.lora_dropout }}</strong></li>
+      <li><span>Precision</span><strong>{{ config.precision }}</strong></li>
+      <li><span>Warmup steps</span><strong>{{ config.warmup_steps }}</strong></li>
+      <li><span>QLoRA tools</span><strong>{{ config.tools | join(", ") }}</strong></li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Progress</h3>
+    <div class="progress large">
+      <div id="progressBar" class="bar" data-progress="{{ (status.progress * 100) | round(1) }}"></div>
+    </div>
+    <p id="progressText" class="muted">Step {{ status.current_step }} / {{ status.max_steps }}</p>
+    <p class="muted">ETA: <span id="etaValue">{{ status.eta_minutes }}</span> menit</p>
+  </div>
+</section>
+
+<section class="card">
+  <h3>Sumber Data Training</h3>
+  <ul class="list">
+    <li><span>Tipe</span><strong>{{ data_source.type }}</strong></li>
+    <li><span>Path</span><strong>{{ data_source.path }}</strong></li>
+    <li><span>Status</span><strong>{{ data_source.message }}</strong></li>
+  </ul>
+</section>
+
+<section class="card">
+  <h3>Metrik Terbaru</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Step</th>
+        <th>Loss</th>
+        <th>LR</th>
+        <th>Throughput</th>
+        <th>Tokens/s</th>
+        <th>Eval Loss</th>
+        <th>Eval PPL</th>
+      </tr>
+    </thead>
+    <tbody id="metricsBody">
+      {% for m in status.metrics %}
+      <tr>
+        <td>{{ m.step }}</td>
+        <td>{{ m.loss }}</td>
+        <td>{{ m.lr }}</td>
+        <td>{{ m.throughput }}</td>
+        <td>{{ m.tokens_per_sec }}</td>
+        <td>{{ m.eval_loss }}</td>
+        <td>{{ m.eval_perplexity }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="card">
+  <h3>Dependensi QLoRA</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Paket</th>
+        <th>Versi</th>
+        <th>Peran</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for d in dependencies %}
+      <tr>
+        <td>{{ d.name }}</td>
+        <td>{{ d.version }}</td>
+        <td>{{ d.purpose }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="card">
+  <h3>UI Monitoring (W&B)</h3>
+  <ul class="list">
+    <li><span>Provider</span><strong>{{ tracking.provider }}</strong></li>
+    <li><span>Project</span><strong>{{ tracking.project }}</strong></li>
+    <li><span>Entity</span><strong>{{ tracking.entity }}</strong></li>
+    <li><span>Run ID</span><strong>{{ tracking.run_id }}</strong></li>
+    <li><span>Run URL</span><strong>{{ tracking.run_url }}</strong></li>
+  </ul>
+</section>
+
+<section class="card">
+  <h3>Adapter QLoRA (Catatan Lama/Baru)</h3>
+  <ul class="list">
+    <li><span>Adapter aktif</span><strong>{{ adapter_policy.active_adapter }}</strong></li>
+    <li><span>Sumber pilihan</span><strong>{{ adapter_policy.active_source }}</strong></li>
+    <li><span>Folder adapter</span><strong>{{ adapter_policy.adapters_dir }}</strong></li>
+    <li><span>Catatan</span><strong>{{ adapter_policy.note }}</strong></li>
+  </ul>
+  <form id="adapterForm" class="adapter-form">
+    <label class="muted" for="adapterSelect">Pilih adapter aktif</label>
+    <div class="adapter-controls">
+      <select id="adapterSelect" name="adapter">
+        <option value="default" {% if adapter_policy.active_adapter == "default" %}selected{% endif %}>
+          default
+        </option>
+        {% for a in adapter_policy.available %}
+        <option value="{{ a.name }}" {% if adapter_policy.active_adapter == a.name %}selected{% endif %}>
+          {{ a.name }}
+        </option>
+        {% endfor %}
+      </select>
+      <button type="submit">Terapkan</button>
+      <span id="adapterStatus" class="muted"></span>
+    </div>
+  </form>
+  <table>
+    <thead>
+      <tr>
+        <th>Adapter</th>
+        <th>Path</th>
+        <th>Updated (UTC)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% if adapter_policy.available %}
+        {% for a in adapter_policy.available %}
+        <tr>
+          <td>{{ a.name }}</td>
+          <td>{{ a.path }}</td>
+          <td>{{ a.updated_at.strftime('%Y-%m-%d %H:%M') }}</td>
+        </tr>
+        {% endfor %}
+      {% else %}
+        <tr>
+          <td colspan="3">Belum ada adapter yang tersimpan.</td>
+        </tr>
+      {% endif %}
+    </tbody>
+  </table>
+</section>
+
+<section class="card">
+  <h3>Validasi Dependensi</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Paket</th>
+        <th>Versi</th>
+        <th>Status</th>
+        <th>Detail</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for d in dependency_checks %}
+      <tr>
+        <td>{{ d.name }}</td>
+        <td>{{ d.version }}</td>
+        <td>
+          <span class="chip {{ "ok" if d.ok else "fail" }}">
+            {{ "OK" if d.ok else "FAIL" }}
+          </span>
+        </td>
+        <td>{{ d.detail }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}
