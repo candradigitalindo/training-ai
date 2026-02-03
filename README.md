@@ -21,6 +21,60 @@ Aplikasi UI informasi pelatihan QLoRA berbasis FastAPI dengan struktur MVC.
 4. Buka
    - http://127.0.0.1:8000/
 
+## Deployment ke Vast.ai (produksi)
+Dokumentasi ini fokus pada setup sekali untuk lingkungan produksi di Vast.ai.
+
+### 1) Upload project
+- Upload repo ini ke instance Vast.ai (Git clone atau upload zip).
+- Pastikan direktori kerja mengarah ke root project ini.
+
+### 2) Buat virtual environment
+- `python -m venv .venv`
+- `source .venv/bin/activate`
+
+### 3) Buat file .env
+Buat file `.env` di root project (contoh di [.env.example](.env.example)).
+
+Minimal isi:
+- `TRAINING_LOG_DIR=outputs/qlora-deepseek-33b/logs`
+- `WANDB_PROJECT=qlora-training` (opsional)
+- `WANDB_ENTITY=<nama-entity>` (opsional)
+- `WANDB_RUN_ID=<run-id>` (opsional)
+
+### 4) Install semua dependensi
+- `pip install -r requirements.txt`
+
+### 5) Jalankan UI (opsional, untuk monitoring)
+- `uvicorn app.main:app --host 0.0.0.0 --port 8000`
+
+### 6) Crawl docs → dataset
+Saat ini proses crawl dijalankan melalui CLI (belum ada tombol di UI).
+
+1. Crawl dokumen:
+   - `python rag/crawl.py`
+2. Build dataset dari hasil crawl:
+   - `python rag/build_dataset.py`
+
+Output:
+- `rag/data/docs.jsonl` (hasil crawl)
+- `data/train.jsonl` (dataset training)
+
+### 7) Training QLoRA hingga selesai
+Jalankan training:
+- `python training/qlora_train.py`
+
+Log training:
+- TensorBoard: `outputs/qlora-deepseek-33b/logs`
+- W&B (jika env diset): tampil di UI training
+
+### 8) Adapter aktif (lama/baru)
+Adapter disimpan di:
+- `outputs/qlora-deepseek-33b/adapters/<nama_adapter>`
+
+Pilih adapter aktif:
+- UI: halaman Training Info → dropdown Adapter
+- atau env: `ACTIVE_ADAPTER=<nama_adapter>`
+
 ## Endpoints
 - UI dashboard: `/`
 - UI training info: `/training`
