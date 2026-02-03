@@ -1,0 +1,2 @@
+# ChromaDB untuk RAG system
+chromadb>=0.4.0

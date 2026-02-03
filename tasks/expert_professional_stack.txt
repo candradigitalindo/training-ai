@@ -1,0 +1,866 @@
+# Expert Professional Training Tasks
+# Specialized for: Laravel + Go + Express.js + Vue.js + React.js + Flutter + WhatsApp Broadcaster
+# Focus: Expert level, Clean Code, Best Practices, Documentation, Testing
+
+# ============================================================================
+# BACKEND - LARAVEL (Expert, Repository Pattern)
+# ============================================================================
+
+# Laravel Repository Pattern - Basics
+Implementasi Repository Pattern untuk User CRUD dengan Laravel versi terbaru, clean code dan best practices
+Buat Service Layer dengan Dependency Injection untuk business logic di Laravel
+Repository Pattern untuk Product Management dengan Eloquent relationships
+Implementasi Unit of Work pattern untuk transaction management di Laravel
+Custom Repository dengan filtering, pagination, dan sorting yang reusable
+
+# Laravel Repository Pattern - Advanced
+Multi-tenancy implementation dengan Repository Pattern di Laravel
+CQRS pattern dengan Laravel: Command dan Query separation
+Repository dengan caching layer (Redis) untuk performance optimization
+Event-driven architecture dengan Laravel Events dan Listeners
+Repository Pattern untuk polymorphic relationships di Laravel
+
+# Laravel API Expert
+RESTful API dengan Laravel Resources dan API versioning (v1, v2)
+GraphQL API implementation dengan Laravel Lighthouse
+API authentication dengan Laravel Sanctum dan Passport
+Rate limiting dan throttling untuk API endpoints
+API documentation dengan Laravel Scribe atau Swagger
+
+# Laravel Testing Expert
+Feature tests untuk API endpoints dengan PHPUnit
+Unit tests untuk Repository dan Service classes
+Integration tests dengan database transactions
+Mock dependencies dengan Mockery untuk isolated testing
+Test-driven development (TDD) workflow untuk new features
+
+# Laravel Advanced Features
+Queue jobs dengan Laravel Horizon untuk background processing
+Real-time features dengan Laravel WebSockets dan Pusher
+File upload dengan validation, storage, dan S3 integration
+Email notifications dengan Queue dan Markdown templates
+Database optimization: indexes, query optimization, N+1 problem solving
+
+# ============================================================================
+# BACKEND - GO (Expert, Modern API Framework)
+# ============================================================================
+
+# Go Gin Framework - Expert Level
+RESTful API dengan Gin framework, clean architecture dan best practices
+Middleware chain untuk authentication, logging, CORS di Gin
+Request validation dengan go-playground/validator
+Error handling dan custom error responses di Gin
+API versioning strategy dengan Gin routing groups
+
+# Go Fiber Framework - Expert Level
+High-performance API dengan Fiber framework (Express-like)
+Middleware untuk JWT authentication dan rate limiting di Fiber
+WebSocket implementation untuk real-time features dengan Fiber
+File upload handling dengan validation di Fiber
+Database integration dengan GORM: migrations, relationships, transactions
+
+# Go API Best Practices
+Clean Architecture di Go: layers separation (handler, service, repository)
+Dependency Injection dengan Wire atau manual DI
+Context usage untuk request scoping dan cancellation
+Graceful shutdown implementation untuk production
+Configuration management dengan Viper dan environment variables
+
+# Go Testing Expert
+Table-driven tests untuk handlers dan services
+Mock database dengan sqlmock untuk repository testing
+Integration tests dengan testcontainers-go
+Benchmark tests untuk performance-critical functions
+Test coverage reporting dan CI integration
+
+# Go Advanced
+gRPC API implementation dengan Protocol Buffers
+Microservices communication dengan message queues (RabbitMQ, Kafka)
+Distributed tracing dengan OpenTelemetry
+Rate limiting dengan Redis dan token bucket algorithm
+Caching strategies dengan Redis: cache-aside, write-through
+
+# ============================================================================
+# BACKEND - EXPRESS.JS (Expert, Modern API)
+# ============================================================================
+
+# Express.js API Expert
+RESTful API dengan Express.js, TypeScript, dan clean architecture
+Custom middleware chain: authentication, validation, error handling
+Request validation dengan Joi atau Zod schemas
+Response normalization dengan envelope pattern
+API versioning dengan routing strategies
+
+# Express.js Advanced Patterns
+Repository Pattern implementation dengan TypeScript
+Dependency Injection dengan tsyringe atau InversifyJS
+Event-driven architecture dengan EventEmitter dan Bull queue
+WebSocket server dengan Socket.io untuk real-time features
+GraphQL server dengan Apollo Server Express
+
+# Express.js Testing Expert
+Unit tests dengan Jest untuk services dan repositories
+Integration tests untuk API endpoints dengan Supertest
+Mock dependencies dengan jest.mock
+E2E tests dengan database testcontainers
+Test coverage dan continuous integration
+
+# Express.js Performance & Security
+Rate limiting per user dengan Redis
+Response compression dan caching strategies
+Helmet.js untuk security headers
+CORS configuration untuk production
+API monitoring dengan Prometheus metrics
+
+# Express.js Database Integration
+Prisma ORM dengan TypeScript: schema, migrations, relations
+Sequelize advanced: transactions, hooks, associations
+MongoDB dengan Mongoose: schemas, validation, aggregation
+Database connection pooling optimization
+Query optimization dan indexing strategies
+
+# ============================================================================
+# WHATSAPP BROADCASTER - EXPERT
+# ============================================================================
+
+# WhatsApp API Integration
+WhatsApp Business API integration untuk messaging
+WhatsApp Web.js implementation untuk automation
+Message templating dan personalization system
+Bulk message sending dengan queue management
+Message scheduling system dengan cron jobs
+
+# WhatsApp Broadcaster Features
+Contact management system dengan segmentation
+Campaign creation dan management
+Message delivery tracking dan analytics
+Webhook handling untuk message status updates
+Auto-reply system dengan keyword matching
+
+# WhatsApp Advanced
+Multi-device support dan session management
+Media handling: images, videos, documents
+Group messaging dan broadcast lists
+Chatbot integration dengan NLP (DialogFlow, Wit.ai)
+Rate limiting compliance dengan WhatsApp policies
+
+# WhatsApp Testing & Monitoring
+Automated testing untuk message flows
+Webhook testing dengan ngrok dan mock servers
+Delivery rate monitoring dan analytics dashboard
+Error handling dan retry mechanisms
+Logging dan debugging strategies
+
+# ============================================================================
+# FRONTEND - VUE.JS (Expert, Latest Version)
+# ============================================================================
+
+# Vue.js 3 Composition API - Expert
+Complex component dengan Composition API dan TypeScript
+Reactive state management dengan ref, reactive, computed
+Custom composables untuk reusable logic
+Lifecycle hooks optimization untuk performance
+Props validation dan emit events dengan TypeScript
+
+# Vue.js State Management - Expert
+Pinia store dengan TypeScript: state, getters, actions
+Store composition dan module organization
+Async actions dengan error handling
+Persisted state dengan local storage
+State devtools integration untuk debugging
+
+# Vue.js Routing & Navigation
+Vue Router advanced: lazy loading, route guards, meta fields
+Nested routes dan dynamic route matching
+Navigation guards untuk authentication
+Route transitions dan animations
+Query parameters dan route state management
+
+# Vue.js Forms & Validation - Expert
+Complex forms dengan v-model dan computed properties
+Form validation dengan VeeValidate atau custom validators
+Multi-step forms dengan progress tracking
+Dynamic form fields generation
+File upload dengan preview dan validation
+
+# Vue.js API Integration - Expert
+Axios interceptors untuk authentication dan error handling
+Composable untuk API calls dengan loading dan error states
+Request cancellation dengan AbortController
+Optimistic updates untuk better UX
+API response caching strategies
+
+# Vue.js Performance Optimization
+Component lazy loading dan code splitting
+Virtual scrolling untuk large lists
+Memoization dengan computed dan watch
+Keep-alive untuk component caching
+Performance profiling dengan Vue Devtools
+
+# Vue.js Testing - Expert
+Unit tests untuk components dengan Vitest
+Component testing dengan Vue Test Utils
+E2E tests dengan Cypress atau Playwright
+Mock API responses untuk isolated testing
+Test coverage dan CI/CD integration
+
+# Vue.js Advanced
+Server-Side Rendering (SSR) dengan Nuxt.js 3
+Static Site Generation (SSG) strategies
+WebSocket integration untuk real-time updates
+Service Worker dan PWA implementation
+Internationalization (i18n) dengan vue-i18n
+
+# ============================================================================
+# FRONTEND - REACT.JS (Expert, Latest Version)
+# ============================================================================
+
+# React 18 - Expert Level
+Complex components dengan hooks: useState, useEffect, useCallback
+Custom hooks untuk reusable stateful logic
+React.memo dan useMemo untuk performance optimization
+useContext untuk state sharing tanpa prop drilling
+Error boundaries untuk graceful error handling
+
+# React State Management - Expert
+Redux Toolkit dengan TypeScript: slices, thunks, RTK Query
+Context API patterns untuk global state
+Zustand atau Jotai untuk lightweight state management
+State normalization strategies
+Immer for immutable state updates
+
+# React Routing - Expert
+React Router v6: nested routes, lazy loading, route guards
+Protected routes dengan authentication
+Route-based code splitting
+Navigation state management
+Route transitions dan animations
+
+# React Forms - Expert
+React Hook Form dengan Zod validation
+Controlled vs uncontrolled components best practices
+Dynamic form fields dengan useFieldArray
+Multi-step forms dengan state management
+File upload dengan drag-and-drop dan preview
+
+# React API Integration - Expert
+Custom hooks untuk data fetching dengan SWR atau React Query
+Request deduplication dan caching
+Optimistic updates pattern
+Infinite scrolling dengan pagination
+WebSocket integration dengan useEffect cleanup
+
+# React Performance - Expert
+Code splitting dengan React.lazy dan Suspense
+Virtual scrolling dengan react-window
+Debouncing dan throttling expensive operations
+React Profiler untuk performance analysis
+Concurrent rendering features (React 18)
+
+# React Testing - Expert
+Component testing dengan React Testing Library
+Integration tests untuk user flows
+Mock API dengan MSW (Mock Service Worker)
+Snapshot testing best practices
+E2E tests dengan Cypress atau Playwright
+
+# React Advanced
+Server Components (React 18) dan Suspense patterns
+Next.js 14: App Router, Server Actions, metadata API
+Static Site Generation dan Incremental Static Regeneration
+Micro-frontends architecture dengan Module Federation
+Accessibility (a11y) best practices dengan ARIA
+
+# ============================================================================
+# UI FRAMEWORKS - BOOTSTRAP & TAILWIND (Expert, Modern Design)
+# ============================================================================
+
+# Bootstrap 5 - Expert Modern UI
+Responsive dashboard layout dengan Bootstrap Grid system
+Custom component library dengan Bootstrap utilities
+Dark mode implementation dengan CSS variables
+Modal, offcanvas, dan dropdown advanced patterns
+Form layouts dengan validation states
+
+# Bootstrap Advanced
+Custom theme dengan SCSS variables
+Component customization dan extension
+Responsive typography dan spacing system
+Accessibility best practices dengan Bootstrap
+Performance optimization: tree-shaking unused CSS
+
+# Tailwind CSS - Expert Modern UI
+Utility-first responsive design patterns
+Custom design system dengan tailwind.config
+Component composition dengan @apply directive
+Dark mode dengan class strategy
+Responsive breakpoints dan mobile-first approach
+
+# Tailwind Advanced
+Custom plugins untuk reusable patterns
+JIT (Just-In-Time) compiler optimization
+Animation dengan Tailwind transitions
+Form styling dengan Tailwind Forms plugin
+Accessibility utilities dan screen reader support
+
+# Modern UI Patterns
+Glassmorphism dan neumorphism designs
+Micro-interactions dan smooth animations
+Loading states dan skeleton screens
+Toast notifications dan alert systems
+Infinite scroll dan lazy loading UI
+
+# ============================================================================
+# MOBILE - FLUTTER (Expert, Latest Version)
+# ============================================================================
+
+# Flutter Expert - Clean Architecture
+Clean Architecture di Flutter: presentation, domain, data layers
+BLoC pattern dengan flutter_bloc untuk state management
+Dependency Injection dengan get_it atau riverpod
+Repository pattern untuk data sources
+Use cases untuk business logic isolation
+
+# Flutter State Management - Expert
+BLoC advanced: events, states, transformers
+Riverpod 2.x dengan providers dan family
+GetX untuk reactive state management
+Provider patterns dan best practices
+State persistence dengan shared_preferences
+
+# Flutter UI Expert
+Custom widgets dengan composition
+Responsive layouts dengan LayoutBuilder dan MediaQuery
+Complex animations dengan AnimationController
+Custom paint untuk unique designs
+Gesture detection dan custom interactions
+
+# Flutter Navigation
+GoRouter untuk declarative routing
+Deep linking dan dynamic links
+Navigation guards dan authentication flows
+Bottom navigation dengan nested routes
+Modal routes dan custom transitions
+
+# Flutter API Integration
+Dio untuk HTTP requests dengan interceptors
+Repository pattern untuk API calls
+Error handling dan retry mechanisms
+Response parsing dengan json_serializable
+API caching strategies dengan hive
+
+# Flutter Testing Expert
+Unit tests untuk business logic dan repositories
+Widget tests dengan flutter_test
+Integration tests untuk user flows
+Mock dependencies dengan mockito
+Golden tests untuk UI regression testing
+
+# Flutter Performance
+ListView optimization dengan const constructors
+Image caching dan optimization
+Isolates untuk heavy computations
+Memory leak detection dan prevention
+App size optimization: code splitting, deferred loading
+
+# Flutter Advanced
+Platform channels untuk native code integration
+Firebase integration: Auth, Firestore, Cloud Messaging
+Local database dengan sqflite atau drift
+Offline-first architecture dengan sync
+Push notifications dan background tasks
+
+# ============================================================================
+# DATABASE - EXPERT LEVEL (MySQL, PostgreSQL, MongoDB)
+# ============================================================================
+
+# MySQL Expert
+Complex queries dengan JOINs, subqueries, CTEs
+Index optimization: B-Tree, Hash, Full-Text
+Query performance tuning dengan EXPLAIN ANALYZE
+Stored procedures dan triggers untuk business logic
+Transaction isolation levels dan locking strategies
+
+# MySQL Advanced
+Partitioning strategies untuk large tables
+Replication setup: master-slave, master-master
+Backup and restore strategies
+Database sharding untuk horizontal scaling
+Query optimization: covering indexes, query cache
+
+# PostgreSQL Expert
+Advanced SQL: window functions, recursive CTEs, arrays
+JSONB operations untuk semi-structured data
+Full-text search dengan tsvector dan GIN indexes
+PL/pgSQL functions dan stored procedures
+Transaction management dengan ACID compliance
+
+# PostgreSQL Advanced
+Table partitioning: range, list, hash
+Materialized views untuk query optimization
+Row-level security untuk multi-tenancy
+Logical replication dan streaming replication
+Performance tuning: vacuum, analyze, connection pooling
+
+# MongoDB Expert
+Aggregation pipeline dengan complex stages
+Index strategies: compound, text, geospatial
+Schema design untuk embedded vs referenced documents
+Transactions dan atomicity in MongoDB
+Query optimization dengan explain plans
+
+# MongoDB Advanced
+Sharding configuration untuk horizontal scaling
+Replica sets untuk high availability
+Change streams untuk real-time data
+Atlas Search untuk full-text search
+Time-series collections untuk analytics
+
+# Database Testing
+Integration tests dengan testcontainers
+Database seeding strategies for tests
+Migration testing and rollback
+Performance testing dengan load simulation
+Data integrity tests
+
+# ============================================================================
+# CLEAN CODE & BEST PRACTICES (Across All Technologies)
+# ============================================================================
+
+# Clean Code Principles
+SOLID principles implementation dalam real projects
+DRY (Don't Repeat Yourself) patterns
+KISS (Keep It Simple, Stupid) approach
+YAGNI (You Aren't Gonna Need It) mindset
+Code organization dan folder structure best practices
+
+# Documentation Expert
+JSDoc/PHPDoc/GoDoc inline documentation standards
+README.md comprehensive documentation
+API documentation dengan OpenAPI/Swagger
+Architecture Decision Records (ADR)
+Code comments best practices: when and how
+
+# Testing Best Practices
+Test-driven development (TDD) workflow
+Behavior-driven development (BDD) dengan Cucumber
+Test pyramid: unit, integration, E2E balance
+Test coverage targets dan quality metrics
+Continuous testing dalam CI/CD pipeline
+
+# Code Review & Quality
+Code review checklist dan best practices
+Static analysis tools: ESLint, PHPStan, golangci-lint
+Code formatting: Prettier, PHP-CS-Fixer, gofmt
+Pre-commit hooks dengan Husky
+Quality gates dalam CI/CD
+
+# Performance Best Practices
+Lazy loading strategies across platforms
+Caching layers: application, database, CDN
+Query optimization techniques
+Memory management dan leak prevention
+Profiling dan performance monitoring
+
+# ============================================================================
+# SERVER & DEVOPS - UBUNTU SERVER (Expert, Latest Version)
+# ============================================================================
+
+# Ubuntu Server Administration - Expert
+Ubuntu Server 24.04 LTS initial setup: security hardening, SSH configuration
+User management: sudo privileges, SSH keys, password policies
+Firewall configuration dengan UFW: port management, IP whitelisting
+Fail2ban setup untuk protection against brute-force attacks
+Automatic security updates dan unattended-upgrades configuration
+
+# Ubuntu Server Security - Expert
+SSL/TLS certificate management dengan Let's Encrypt dan Certbot
+Security best practices: disable root login, change SSH port, key-based auth
+AppArmor atau SELinux configuration untuk application isolation
+Intrusion detection dengan AIDE atau Tripwire
+Log management: rsyslog, logrotate, centralized logging
+
+# Ubuntu Server Performance Tuning
+Kernel parameter tuning untuk high-performance applications
+Memory management: swap optimization, OOM killer configuration
+Disk I/O optimization: scheduler tuning, filesystem selection
+Network stack tuning: TCP/IP parameters, connection limits
+Resource monitoring dengan htop, iotop, nethogs
+
+# Ubuntu Server Storage Management
+LVM (Logical Volume Manager) untuk flexible storage
+RAID configuration: RAID 1, RAID 5, RAID 10 setup
+Filesystem management: ext4, XFS, Btrfs comparison dan setup
+Disk quota management untuk multi-user environments
+Backup strategies: rsync, tar, automated backup scripts
+
+# Ubuntu Server Networking
+Network interface configuration: static IP, bonding, bridging
+DNS configuration: /etc/hosts, /etc/resolv.conf, systemd-resolved
+VPN setup: OpenVPN, WireGuard server configuration
+Network troubleshooting: ping, traceroute, netstat, ss, tcpdump
+iptables dan nftables untuk advanced firewall rules
+
+# ============================================================================
+# WEB SERVERS - NGINX (Expert Configuration)
+# ============================================================================
+
+# Nginx Configuration - Expert Level
+Nginx installation dan initial configuration untuk production
+Virtual hosts (server blocks) untuk multiple websites
+SSL/TLS configuration dengan HTTP/2 dan TLS 1.3
+Reverse proxy setup untuk Node.js, Python, Go applications
+Load balancing: round-robin, least connections, IP hash
+
+# Nginx Performance Optimization
+Worker processes dan worker connections tuning
+Gzip compression configuration untuk static assets
+Browser caching dengan expires dan cache-control headers
+FastCGI caching untuk PHP applications
+HTTP/2 server push dan multiplexing
+
+# Nginx Security Best Practices
+Rate limiting untuk prevent DDoS attacks
+Request filtering dan blocking malicious requests
+Security headers: HSTS, X-Frame-Options, CSP
+Client certificate authentication
+ModSecurity WAF integration
+
+# Nginx Advanced Features
+URL rewriting dengan regex patterns
+Custom error pages dan maintenance mode
+Access control: IP-based, authentication, geo-blocking
+WebSocket proxying untuk real-time applications
+Nginx as API gateway dengan dynamic routing
+
+# Nginx for Microservices
+Service discovery integration
+Health checks dan automatic failover
+Circuit breaker pattern implementation
+Request routing berdasarkan headers atau cookies
+A/B testing configuration
+
+# Nginx Monitoring & Logging
+Access logs dan error logs analysis
+Nginx status module untuk real-time metrics
+Integration dengan Prometheus dan Grafana
+Log rotation dan retention policies
+Performance metrics: requests/sec, response time, error rate
+
+# ============================================================================
+# WEB SERVERS - APACHE (Expert Configuration)
+# ============================================================================
+
+# Apache Configuration - Expert Level
+Apache 2.4 installation dan MPM selection (prefork, worker, event)
+Virtual hosts configuration untuk multiple domains
+SSL/TLS setup dengan mod_ssl dan HTTP/2
+.htaccess optimization dan security
+Apache modules: enabling, disabling, custom modules
+
+# Apache Performance Tuning
+MPM configuration tuning untuk high traffic
+KeepAlive optimization
+Apache caching: mod_cache, mod_cache_disk
+Compression dengan mod_deflate dan mod_gzip
+Resource limits: MaxClients, MaxRequestWorkers
+
+# Apache Security Hardening
+ModSecurity configuration untuk WAF
+mod_evasive untuk DDoS protection
+Directory permissions dan access control
+Hiding Apache version dan server signature
+Request filtering dengan mod_rewrite rules
+
+# Apache for Applications
+PHP-FPM integration dengan Apache
+Reverse proxy dengan mod_proxy untuk backend apps
+WebSocket support dengan mod_proxy_wstunnel
+Load balancing dengan mod_proxy_balancer
+SSI (Server Side Includes) untuk dynamic content
+
+# Apache Monitoring & Troubleshooting
+Server status module untuk monitoring
+Log analysis dengan tools (AWStats, Webalizer)
+Performance profiling dengan ab (Apache Bench)
+Error diagnosis dan debugging
+Integration dengan monitoring stacks
+
+# ============================================================================
+# APPLICATION SERVER CONFIGURATION
+# ============================================================================
+
+# PHP-FPM Expert Configuration
+PHP-FPM pool configuration untuk multiple applications
+Performance tuning: pm.max_children, pm.start_servers
+OPcache configuration untuk PHP performance
+PHP security: disable_functions, open_basedir
+PHP-FPM dengan Nginx dan Apache integration
+
+# Node.js Production Setup
+PM2 process manager: cluster mode, auto-restart, load balancing
+Environment variables management
+Memory leak detection dan prevention
+Log management dengan PM2
+Zero-downtime deployment strategies
+
+# Python Application Server
+Gunicorn configuration untuk Django/Flask apps
+uWSGI setup dengan Nginx
+Supervisor untuk process management
+Virtual environment best practices
+Application monitoring dan error tracking
+
+# Database Server Configuration
+MySQL/MariaDB tuning untuk production workloads
+PostgreSQL configuration optimization
+MongoDB replica set setup
+Redis configuration: persistence, replication, clustering
+Database backup automation dan disaster recovery
+
+# ============================================================================
+# NETWORKING - MIKROTIK (Expert Level)
+# ============================================================================
+
+# MikroTik RouterOS - Fundamentals Expert
+Initial RouterOS configuration: IP addressing, DNS, NTP
+User management dan secure access: SSH keys, user groups
+Backup dan restore configuration
+RouterOS upgrade strategies
+License management dan feature sets
+
+# MikroTik Routing - Expert
+Static routing dengan next-hop dan gateway
+Dynamic routing: OSPF, BGP, RIP configuration
+Policy-based routing (PBR) untuk traffic steering
+ECMP (Equal-Cost Multi-Path) load balancing
+Route filtering dan redistribution
+
+# MikroTik Firewall - Expert Level
+Firewall filter rules: chain structure, best practices
+NAT configuration: srcnat, dstnat, masquerade
+Mangle untuk packet marking dan traffic control
+Address lists untuk dynamic blocking
+Connection tracking optimization
+
+# MikroTik Wireless - Expert
+Wireless interface configuration: frequency, channel width
+Wireless security: WPA3, 802.1X authentication
+Wireless bridge dan mesh networking
+Wireless QoS dan airtime fairness
+Site survey dan interference analysis
+
+# MikroTik Hotspot & User Management
+Hotspot server configuration
+User Manager integration
+RADIUS authentication
+Bandwidth management per user
+Walled garden untuk free access
+
+# MikroTik QoS & Bandwidth Management
+Queue types: simple queue, queue tree
+HTB (Hierarchical Token Bucket) implementation
+PCQ (Per Connection Queue) untuk fair distribution
+Burst configuration untuk optimized browsing
+Traffic shaping strategies
+
+# MikroTik VPN - Expert
+IPsec VPN: site-to-site, road warrior
+OpenVPN server dan client configuration
+PPTP dan L2TP/IPsec setup
+WireGuard VPN implementation
+VPN troubleshooting dan performance tuning
+
+# MikroTik MPLS & Advanced Routing
+MPLS configuration untuk service provider
+VPLS (Virtual Private LAN Service)
+VRRP untuk high availability
+BFD (Bidirectional Forwarding Detection)
+Advanced routing policies
+
+# MikroTik Monitoring & Troubleshooting
+The Dude network monitoring tool
+SNMP configuration dan monitoring
+Traffic monitoring dengan Torch
+Packet capture dan analysis
+Log analysis dan automated alerts
+
+# ============================================================================
+# NETWORKING - CISCO (Expert Level)
+# ============================================================================
+
+# Cisco IOS/IOS-XE - Expert Fundamentals
+Initial router/switch configuration: hostname, passwords, banners
+Interface configuration: IP addressing, descriptions, speed/duplex
+VLANs: creation, trunking (802.1Q), inter-VLAN routing
+Port security dan MAC address filtering
+SSH configuration dan secure access
+
+# Cisco Routing - Expert
+Static routing: next-hop, exit interface, floating routes
+EIGRP configuration: metric tuning, authentication, summarization
+OSPF: multi-area design, LSA types, authentication
+BGP: eBGP, iBGP, route filtering, communities
+Route redistribution dan route maps
+
+# Cisco Switching - Expert
+STP (Spanning Tree Protocol): PVST+, Rapid-PVST+, MST
+EtherChannel: LACP, PAgP, load balancing
+VTP (VLAN Trunking Protocol) configuration
+Port security advanced: sticky MAC, violation modes
+Storm control dan broadcast suppression
+
+# Cisco Security - Expert Level
+Access Control Lists (ACL): standard, extended, named
+Zone-based firewall configuration
+AAA (Authentication, Authorization, Accounting) dengan RADIUS/TACACS+
+Port security dan DHCP snooping
+IP Source Guard dan Dynamic ARP Inspection
+
+# Cisco High Availability
+HSRP (Hot Standby Router Protocol) configuration
+VRRP dan GLBP for gateway redundancy
+StackWise dan VSS (Virtual Switching System)
+Redundant links dengan STP optimization
+Failover testing dan monitoring
+
+# Cisco QoS - Expert
+Classification dan marking (DSCP, CoS)
+Policing dan shaping strategies
+Queuing mechanisms: FIFO, PQ, WFQ, CBWFQ
+LLQ (Low Latency Queuing) untuk voice
+QoS policy design dan implementation
+
+# Cisco VPN & Remote Access
+Site-to-site VPN dengan IPsec
+DMVPN (Dynamic Multipoint VPN)
+FlexVPN configuration
+SSL VPN dengan ASA atau IOS
+VPN troubleshooting dan debugging
+
+# Cisco Wireless - Expert
+Wireless LAN Controller (WLC) configuration
+Autonomous AP vs Lightweight AP
+CAPWAP tunnel configuration
+Wireless security: WPA3-Enterprise, 802.1X
+RF planning dan channel design
+
+# Cisco Network Services
+DHCP server dan relay configuration
+DNS configuration dan integration
+NTP time synchronization
+NAT/PAT: static, dynamic, overload
+Multicast routing: PIM, IGMP
+
+# Cisco Monitoring & Management
+SNMP v2c dan v3 configuration
+NetFlow untuk traffic analysis
+Syslog server integration
+CDP dan LLDP for neighbor discovery
+Network automation dengan Python dan APIs
+
+# ============================================================================
+# FIBER OPTIC - FTTH (Expert Level)
+# ============================================================================
+
+# FTTH Network Design - Expert
+PON architecture: GPON, EPON, XG-PON, XGS-PON comparison
+Splitter placement: centralized vs distributed
+Power budget calculation dan link loss analysis
+ODN (Optical Distribution Network) design
+Fiber route planning dan documentation
+
+# FTTH Equipment Configuration
+OLT (Optical Line Terminal) configuration
+ONT/ONU provisioning dan management
+Service profiles: internet, IPTV, VoIP
+VLAN tagging untuk service separation
+QoS configuration untuk triple-play services
+
+# Fiber Optic Installation - Expert
+Fiber splicing: fusion splicing, mechanical splicing
+Connector types: SC, LC, FC/APC installation
+Cable management: slack storage, bend radius
+Fiber testing: OTDR, power meter, visual fault locator
+Documentation: as-built drawings, test results
+
+# FTTH Troubleshooting - Expert
+OTDR trace analysis: splice loss, connector loss, breaks
+Power budget verification
+ONT signal level troubleshooting
+Service degradation diagnosis
+Emergency restoration procedures
+
+# FTTH Network Management
+NMS (Network Management System) untuk FTTH
+Alarm management dan escalation
+Performance monitoring: bandwidth, latency, packet loss
+Firmware upgrade strategies
+Capacity planning dan forecasting
+
+# FTTH Security & Access Control
+MAC address binding
+PPPoE authentication
+802.1X port-based authentication
+Service encryption untuk data privacy
+Rogue ONT detection
+
+# Passive Optical Components
+Splitter ratios: 1:2, 1:4, 1:8, 1:16, 1:32, 1:64
+PLC splitter vs FBT splitter
+Fiber patch panels dan ODF organization
+Closure types dan applications
+Fiber cable types: ribbon, loose tube, tight buffer
+
+# FTTH Standards & Protocols
+ITU-T G.984 (GPON) specifications
+IEEE 802.3ah (EPON) standards
+Service level agreements (SLA) parameters
+Wavelength allocation: downstream/upstream
+DBA (Dynamic Bandwidth Allocation) algorithms
+
+# FTTH Service Activation
+New customer provisioning workflow
+Service testing before activation
+Bandwidth profile assignment
+CPE (Customer Premises Equipment) configuration
+Customer acceptance testing
+
+# ============================================================================
+# NETWORK MONITORING & AUTOMATION
+# ============================================================================
+
+# Network Monitoring Tools - Expert
+Zabbix monitoring setup untuk network devices
+Grafana dashboards untuk visualization
+PRTG Network Monitor configuration
+LibreNMS deployment dan customization
+Nagios/Icinga for alerting
+
+# Network Automation - Expert
+Ansible playbooks untuk network configuration
+Python dengan Netmiko untuk device automation
+NAPALM untuk multi-vendor automation
+Nornir framework untuk network automation
+CI/CD pipeline untuk network changes
+
+# Network Documentation
+Network topology mapping dengan draw.io atau Visio
+IP address management (IPAM) dengan phpIPAM atau NetBox
+Configuration backup automation
+Change management documentation
+Runbook creation untuk common tasks
+
+# Network Performance Testing
+iPerf untuk bandwidth testing
+MTR (My Traceroute) untuk path analysis
+Smokeping untuk latency monitoring
+Load testing untuk firewall dan routers
+Baseline establishment dan anomaly detection
+
+# Network Security Monitoring
+IDS/IPS deployment: Snort, Suricata
+Network traffic analysis dengan Wireshark
+Flow analysis dengan ntop/ntopng
+Security event correlation
+Threat hunting procedures
